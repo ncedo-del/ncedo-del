@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm working towards developing my skills in web development <br>I'm a aspiring programmer <br>A self taught web developer <br>Fun fact I am a polymath
+I'm working towards developing my skills in web development <br>I'm a halfvibecoder programmer <br>A self taught web developer <br>Fun fact I am a polymath
 
 
 ## 🌐 Socials:
